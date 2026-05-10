@@ -1,0 +1,13 @@
+{
+  "version": "2.5.2",
+  "buildNumber": 11,
+  "apkUrl": "https://github.com/abixcorp/AbixOpenSource/raw/refs/heads/main/app/abix-android.apk",
+  "apkSizeBytes": 72040918,
+  "apkSha256": "a9eea4793fbcd23476f0e1ec05fa4be64e7a752417686fff0e00bd4bc185bf53",
+  "mandatory": false,
+  "releasedAt": "2026-05-06T20:49:37.532Z",
+  "releaseNotes": {
+    "fr": "Corrections de certaines sources de chaines télés",
+    "en": ""
+  }
+}

@@ -1,0 +1,32 @@
+# Abix
+
+> Abix est une plateforme française de streaming multimédia. Elle propose des films, séries, TV en direct, et des fonctionnalités sociales comme les Watch Parties synchronisées. Interface moderne, compatible multi-appareils, avec support navigateur et extensions.
+
+## Pages principales
+
+- [Accueil](https://abix.llc/) : page d'accueil avec sélections et contenus mis en avant
+- [Films](https://abix.llc/movies) : catalogue complet de films
+- [Séries TV](https://abix.llc/tv-shows) : catalogue des séries et épisodes
+- [Recherche](https://abix.llc/search) : recherche multimédia
+- [TV en direct](https://abix.llc/live-tv) : chaînes en direct
+- [Collections](https://abix.llc/collections) : collections thématiques
+- [Roulette](https://abix.llc/roulette) : découverte aléatoire
+- [Watch Parties](https://abix.llc/watchparty/list) : visionnage synchronisé entre amis
+
+## Informations
+
+- [À propos](https://abix.llc/about) : présentation et mission
+- [VIP](https://abix.llc/vip) : programme premium
+- [Extension](https://abix.llc/extension) : extensions Chrome, Firefox et userscript
+- [Débrid](https://abix.llc/debrid) : intégration des services de débridage
+
+## Légal
+
+- [Conditions d'utilisation](https://abix.llc/terms-of-service)
+- [Politique de confidentialité](https://abix.llc/privacy)
+- [DMCA](https://abix.llc/dmca) : procédure de retrait de contenu
+- Licence du projet : CC BY-NC 4.0 (usage non-commercial)
+
+## Contact
+
+- Support : contact@abix.com
